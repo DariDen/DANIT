@@ -14,7 +14,7 @@ class Alphabet:
 
 
 class EngAlphabet(Alphabet):
-    letters_num = 26
+    _letters_num = 26
 
     def __init__(self):
         super().__init__('En', string.ascii_uppercase)
@@ -23,7 +23,7 @@ class EngAlphabet(Alphabet):
         return letter.upper() in self.letters
 
     def letters_num(self):
-        return EngAlphabet.letters_num
+        return EngAlphabet._letters_num
 
     def example():
         return 'Example in English'
